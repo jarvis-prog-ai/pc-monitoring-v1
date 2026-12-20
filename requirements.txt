@@ -1,0 +1,4 @@
+# Core functionality uses only Python's standard library (zero required dependencies).
+# Optional: uncomment below for active window title detection on Windows/macOS/Linux.
+# psutil>=5.9.0
+# pygetwindow>=0.0.9

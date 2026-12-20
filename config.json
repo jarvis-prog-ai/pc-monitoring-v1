@@ -1,0 +1,15 @@
+{
+  "sample_interval_seconds": 10,
+  "idle_threshold_seconds": 120,
+  "report_interval_minutes": 30,
+  "db_path": "activity_pulse.db",
+  "reports_dir": "reports",
+  "default_category": "Other",
+  "categories": {
+    "Coding": ["code", "vscode", "pycharm", "terminal", "powershell", "cmd", "git", "sublime", "neovim", "vim", "cursor"],
+    "Browser": ["chrome", "firefox", "edge", "brave", "opera", "safari"],
+    "Writing & Study": ["word", "obsidian", "notion", "pdf", "acrobat", "docs", "notepad", "libreoffice"],
+    "Design & Media": ["photoshop", "figma", "canva", "blender", "premiere", "davinci", "audacity", "vlc", "spotify"],
+    "Communication": ["slack", "discord", "teams", "zoom", "outlook", "thunderbird", "whatsapp", "telegram"]
+  }
+}
